@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "urlpicture:block/picture" },
+    "facing=east":  { "model": "urlpicture:block/picture", "y": 90 },
+    "facing=south": { "model": "urlpicture:block/picture", "y": 180 },
+    "facing=west":  { "model": "urlpicture:block/picture", "y": 270 }
+  }
+}
